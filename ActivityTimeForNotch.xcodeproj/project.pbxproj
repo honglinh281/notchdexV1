@@ -1,0 +1,537 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		TA0000000000000000000101 /* ActivityTimeForNotchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000011 /* ActivityTimeForNotchApp.swift */; };
+		TA0000000000000000000102 /* AppShell.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000012 /* AppShell.swift */; };
+		TA0000000000000000000103 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000013 /* Models.swift */; };
+		TA0000000000000000000104 /* UsageFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000014 /* UsageFormatting.swift */; };
+		TA0000000000000000000105 /* UsagePersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000015 /* UsagePersistence.swift */; };
+		TA0000000000000000000106 /* SystemAdapters.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000016 /* SystemAdapters.swift */; };
+		TA0000000000000000000107 /* ActivityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000017 /* ActivityViewModel.swift */; };
+		TA0000000000000000000108 /* OverlayWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000018 /* OverlayWindow.swift */; };
+		TA0000000000000000000109 /* OverlayViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000019 /* OverlayViews.swift */; };
+		TA0000000000000000000110 /* OverlayPreviews.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA000000000000000000001A /* OverlayPreviews.swift */; };
+		TA0000000000000000000203 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000013 /* Models.swift */; };
+		TA0000000000000000000204 /* UsageFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000014 /* UsageFormatting.swift */; };
+		TA0000000000000000000205 /* UsagePersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000015 /* UsagePersistence.swift */; };
+		TA0000000000000000000206 /* SystemAdapters.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000016 /* SystemAdapters.swift */; };
+		TA0000000000000000000207 /* ActivityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000017 /* ActivityViewModel.swift */; };
+		TA0000000000000000000208 /* UsageFormattingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA000000000000000000001B /* UsageFormattingTests.swift */; };
+		TA0000000000000000000209 /* UsageAccumulatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA000000000000000000001C /* UsageAccumulatorTests.swift */; };
+		TA0000000000000000000311 /* Pomodoro.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000301 /* Pomodoro.swift */; };
+		TA0000000000000000000312 /* PomodoroViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000302 /* PomodoroViews.swift */; };
+		TA0000000000000000000321 /* Pomodoro.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000301 /* Pomodoro.swift */; };
+		TA0000000000000000000322 /* PomodoroTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000303 /* PomodoroTests.swift */; };
+		TA0000000000000000000411 /* PhosphorSwift in Frameworks */ = {isa = PBXBuildFile; productRef = TA0000000000000000000402 /* PhosphorSwift */; };
+		TA0000000000000000000511 /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000501 /* DesignTokens.swift */; };
+		TA0000000000000000000512 /* Raw in Resources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000502 /* Raw */; };
+		TA0000000000000000000611 /* OverlayWindowGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000601 /* OverlayWindowGeometry.swift */; };
+		TA0000000000000000000621 /* OverlayWindowGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000601 /* OverlayWindowGeometry.swift */; };
+		TA0000000000000000000711 /* Media.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000701 /* Media.swift */; };
+		TA0000000000000000000712 /* MediaViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000702 /* MediaViews.swift */; };
+		TA0000000000000000000713 /* MediaRemoteAdapter in Resources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000704 /* MediaRemoteAdapter */; };
+		TA0000000000000000000721 /* Media.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000701 /* Media.swift */; };
+		TA0000000000000000000722 /* MediaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000703 /* MediaTests.swift */; };
+		TA0000000000000000000811 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = TA0000000000000000000801 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		TA0000000000000000000004 /* ActivityTimeForNotch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ActivityTimeForNotch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		TA0000000000000000000005 /* ActivityTimeForNotchTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ActivityTimeForNotchTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		TA0000000000000000000011 /* ActivityTimeForNotchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityTimeForNotchApp.swift; sourceTree = "<group>"; };
+		TA0000000000000000000012 /* AppShell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShell.swift; sourceTree = "<group>"; };
+		TA0000000000000000000013 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		TA0000000000000000000014 /* UsageFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageFormatting.swift; sourceTree = "<group>"; };
+		TA0000000000000000000015 /* UsagePersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsagePersistence.swift; sourceTree = "<group>"; };
+		TA0000000000000000000016 /* SystemAdapters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemAdapters.swift; sourceTree = "<group>"; };
+		TA0000000000000000000017 /* ActivityViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityViewModel.swift; sourceTree = "<group>"; };
+		TA0000000000000000000018 /* OverlayWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindow.swift; sourceTree = "<group>"; };
+		TA0000000000000000000019 /* OverlayViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayViews.swift; sourceTree = "<group>"; };
+		TA000000000000000000001A /* OverlayPreviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayPreviews.swift; sourceTree = "<group>"; };
+		TA000000000000000000001B /* UsageFormattingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageFormattingTests.swift; sourceTree = "<group>"; };
+		TA000000000000000000001C /* UsageAccumulatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageAccumulatorTests.swift; sourceTree = "<group>"; };
+		TA0000000000000000000301 /* Pomodoro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pomodoro.swift; sourceTree = "<group>"; };
+		TA0000000000000000000302 /* PomodoroViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroViews.swift; sourceTree = "<group>"; };
+		TA0000000000000000000303 /* PomodoroTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroTests.swift; sourceTree = "<group>"; };
+		TA0000000000000000000501 /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		TA0000000000000000000502 /* Raw */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Raw; sourceTree = "<group>"; };
+		TA0000000000000000000601 /* OverlayWindowGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindowGeometry.swift; sourceTree = "<group>"; };
+		TA0000000000000000000701 /* Media.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Media.swift; sourceTree = "<group>"; };
+		TA0000000000000000000702 /* MediaViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaViews.swift; sourceTree = "<group>"; };
+		TA0000000000000000000703 /* MediaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaTests.swift; sourceTree = "<group>"; };
+		TA0000000000000000000704 /* MediaRemoteAdapter */ = {isa = PBXFileReference; lastKnownFileType = folder; path = MediaRemoteAdapter; sourceTree = "<group>"; };
+		TA0000000000000000000801 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		TA0000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				TA0000000000000000000411 /* PhosphorSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		TA000000000000000000000B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		TA0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				TA000000000000000000000D /* ActivityTimeForNotch */,
+				TA0000000000000000000010 /* ActivityTimeForNotchTests */,
+				TA0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		TA0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				TA0000000000000000000004 /* ActivityTimeForNotch.app */,
+				TA0000000000000000000005 /* ActivityTimeForNotchTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		TA000000000000000000000D /* ActivityTimeForNotch */ = {
+			isa = PBXGroup;
+			children = (
+				TA000000000000000000000E /* App */,
+				TA0000000000000000000801 /* Assets.xcassets */,
+				TA0000000000000000000500 /* DesignTokens */,
+				TA0000000000000000000704 /* MediaRemoteAdapter */,
+				TA000000000000000000000F /* Core */,
+				TA000000000000000000001D /* Overlay */,
+			);
+			path = ActivityTimeForNotch;
+			sourceTree = "<group>";
+		};
+		TA000000000000000000000E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				TA0000000000000000000011 /* ActivityTimeForNotchApp.swift */,
+				TA0000000000000000000012 /* AppShell.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		TA000000000000000000000F /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				TA0000000000000000000013 /* Models.swift */,
+				TA0000000000000000000014 /* UsageFormatting.swift */,
+				TA0000000000000000000015 /* UsagePersistence.swift */,
+				TA0000000000000000000016 /* SystemAdapters.swift */,
+				TA0000000000000000000017 /* ActivityViewModel.swift */,
+				TA0000000000000000000301 /* Pomodoro.swift */,
+				TA0000000000000000000701 /* Media.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		TA0000000000000000000010 /* ActivityTimeForNotchTests */ = {
+			isa = PBXGroup;
+			children = (
+				TA000000000000000000001B /* UsageFormattingTests.swift */,
+				TA000000000000000000001C /* UsageAccumulatorTests.swift */,
+				TA0000000000000000000303 /* PomodoroTests.swift */,
+				TA0000000000000000000703 /* MediaTests.swift */,
+			);
+			path = ActivityTimeForNotchTests;
+			sourceTree = "<group>";
+		};
+		TA000000000000000000001D /* Overlay */ = {
+			isa = PBXGroup;
+			children = (
+				TA0000000000000000000601 /* OverlayWindowGeometry.swift */,
+				TA0000000000000000000018 /* OverlayWindow.swift */,
+				TA0000000000000000000019 /* OverlayViews.swift */,
+				TA0000000000000000000702 /* MediaViews.swift */,
+				TA0000000000000000000302 /* PomodoroViews.swift */,
+				TA000000000000000000001A /* OverlayPreviews.swift */,
+			);
+			path = Overlay;
+			sourceTree = "<group>";
+		};
+		TA0000000000000000000500 /* DesignTokens */ = {
+			isa = PBXGroup;
+			children = (
+				TA0000000000000000000501 /* DesignTokens.swift */,
+				TA0000000000000000000502 /* Raw */,
+			);
+			path = DesignTokens;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TA0000000000000000000006 /* ActivityTimeForNotch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = TA0000000000000000000021 /* Build configuration list for PBXNativeTarget "ActivityTimeForNotch" */;
+			buildPhases = (
+				TA0000000000000000000008 /* Sources */,
+				TA0000000000000000000007 /* Frameworks */,
+				TA0000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ActivityTimeForNotch;
+			packageProductDependencies = (
+				TA0000000000000000000402 /* PhosphorSwift */,
+			);
+			productName = ActivityTimeForNotch;
+			productReference = TA0000000000000000000004 /* ActivityTimeForNotch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		TA000000000000000000000A /* ActivityTimeForNotchTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = TA0000000000000000000022 /* Build configuration list for PBXNativeTarget "ActivityTimeForNotchTests" */;
+			buildPhases = (
+				TA000000000000000000000C /* Sources */,
+				TA000000000000000000000B /* Frameworks */,
+				TA000000000000000000001E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ActivityTimeForNotchTests;
+			packageProductDependencies = (
+			);
+			productName = ActivityTimeForNotchTests;
+			productReference = TA0000000000000000000005 /* ActivityTimeForNotchTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		TA0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					TA0000000000000000000006 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					TA000000000000000000000A = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = TA0000000000000000000006;
+					};
+				};
+			};
+			buildConfigurationList = TA0000000000000000000020 /* Build configuration list for PBXProject "ActivityTimeForNotch" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = TA0000000000000000000002;
+			packageReferences = (
+				TA0000000000000000000401 /* XCRemoteSwiftPackageReference "swift" */,
+			);
+			productRefGroup = TA0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TA0000000000000000000006 /* ActivityTimeForNotch */,
+				TA000000000000000000000A /* ActivityTimeForNotchTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		TA0000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				TA0000000000000000000811 /* Assets.xcassets in Resources */,
+				TA0000000000000000000512 /* Raw in Resources */,
+				TA0000000000000000000713 /* MediaRemoteAdapter in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		TA000000000000000000001E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		TA0000000000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				TA0000000000000000000101 /* ActivityTimeForNotchApp.swift in Sources */,
+				TA0000000000000000000102 /* AppShell.swift in Sources */,
+				TA0000000000000000000103 /* Models.swift in Sources */,
+				TA0000000000000000000104 /* UsageFormatting.swift in Sources */,
+				TA0000000000000000000105 /* UsagePersistence.swift in Sources */,
+				TA0000000000000000000106 /* SystemAdapters.swift in Sources */,
+				TA0000000000000000000107 /* ActivityViewModel.swift in Sources */,
+				TA0000000000000000000611 /* OverlayWindowGeometry.swift in Sources */,
+				TA0000000000000000000108 /* OverlayWindow.swift in Sources */,
+				TA0000000000000000000109 /* OverlayViews.swift in Sources */,
+				TA0000000000000000000712 /* MediaViews.swift in Sources */,
+				TA0000000000000000000110 /* OverlayPreviews.swift in Sources */,
+				TA0000000000000000000311 /* Pomodoro.swift in Sources */,
+				TA0000000000000000000312 /* PomodoroViews.swift in Sources */,
+				TA0000000000000000000711 /* Media.swift in Sources */,
+				TA0000000000000000000511 /* DesignTokens.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		TA000000000000000000000C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				TA0000000000000000000203 /* Models.swift in Sources */,
+				TA0000000000000000000204 /* UsageFormatting.swift in Sources */,
+				TA0000000000000000000205 /* UsagePersistence.swift in Sources */,
+				TA0000000000000000000206 /* SystemAdapters.swift in Sources */,
+				TA0000000000000000000207 /* ActivityViewModel.swift in Sources */,
+				TA0000000000000000000621 /* OverlayWindowGeometry.swift in Sources */,
+				TA0000000000000000000208 /* UsageFormattingTests.swift in Sources */,
+				TA0000000000000000000209 /* UsageAccumulatorTests.swift in Sources */,
+				TA0000000000000000000321 /* Pomodoro.swift in Sources */,
+				TA0000000000000000000322 /* PomodoroTests.swift in Sources */,
+				TA0000000000000000000721 /* Media.swift in Sources */,
+				TA0000000000000000000722 /* MediaTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		TA0000000000000000000031 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		TA0000000000000000000032 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		TA0000000000000000000033 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NotchDex;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Activity Time reads browser and media app information to show activity, playback metadata, and media controls.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.unitedlab.notchdex;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		TA0000000000000000000034 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = NotchDex;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "Activity Time reads browser and media app information to show activity, playback metadata, and media controls.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				"MARKETING_VERSION[sdk=macosx*]" = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.unitedlab.notchdex;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		TA0000000000000000000035 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codex.ActivityTimeForNotchTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = xctest;
+			};
+			name = Debug;
+		};
+		TA0000000000000000000036 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codex.ActivityTimeForNotchTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = xctest;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		TA0000000000000000000020 /* Build configuration list for PBXProject "ActivityTimeForNotch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				TA0000000000000000000031 /* Debug */,
+				TA0000000000000000000032 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		TA0000000000000000000021 /* Build configuration list for PBXNativeTarget "ActivityTimeForNotch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				TA0000000000000000000033 /* Debug */,
+				TA0000000000000000000034 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		TA0000000000000000000022 /* Build configuration list for PBXNativeTarget "ActivityTimeForNotchTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				TA0000000000000000000035 /* Debug */,
+				TA0000000000000000000036 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		TA0000000000000000000401 /* XCRemoteSwiftPackageReference "swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/phosphor-icons/swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		TA0000000000000000000402 /* PhosphorSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = TA0000000000000000000401 /* XCRemoteSwiftPackageReference "swift" */;
+			productName = PhosphorSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = TA0000000000000000000001 /* Project object */;
+}

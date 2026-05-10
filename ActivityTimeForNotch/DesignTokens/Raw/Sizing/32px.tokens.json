@@ -1,0 +1,24 @@
+{
+  "Icon": {
+    "Icon": {
+      "$type": "number",
+      "$value": 32,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:332:17354",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:8d3ee3b8d38cb3d90d7c62c60f38ad1666d548f5/-1:-1",
+          "targetVariableName": "Number/32",
+          "targetVariableSetId": "VariableCollectionId:46d83dc45faffa77a9247ed560e889e250b7b8f2/-1:-1",
+          "targetVariableSetName": "Primitive"
+        },
+        "com.figma.isOverride": true
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "32px"
+  }
+}
